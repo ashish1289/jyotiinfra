@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Image from "next/image";
+import { PersonIcon } from "@/components/PersonIcon";
 import Link from "next/link";
 import { Users, ArrowRight } from "lucide-react";
 
@@ -9,7 +9,7 @@ const leaders = [
   {
     name: "Nava Jyoti Patnaik",
     position: "Managing Director",
-    image: "/images/navajyoti_patnaik.png",
+    gender: "male" as const,
     experience: "25+ Years Experience",
     highlights: ["10 MW Solar with SECI", "65 MW Wind Energy", "Sustainable Mining & Steel"],
     number: "01",
@@ -18,7 +18,7 @@ const leaders = [
   {
     name: "Devjyoti Patnaik",
     position: "Director",
-    image: "/images/devjyoti_patnaik.png",
+    gender: "male" as const,
     experience: "25+ Years Experience",
     highlights: ["Automotive Retail Giant", "Odisha EV Transition", "Solar Power Investments"],
     number: "02",
@@ -27,11 +27,11 @@ const leaders = [
   {
     name: "Roopali Mohanti",
     position: "Director",
-    image: "/images/roopali_mohanti.png",
+    gender: "female" as const,
     experience: "10+ Years Experience",
-    highlights: ["Taj Puri Resort & Spa", "IHCL Brand Alliance", "Eco-Conscious Tourism"],
+    highlights: ["Taj Puri Resort & Spa", "Indian Hotels Company Limited", "Eco-Conscious Tourism"],
     number: "03",
-    bio: "Extensive background with IHCL luxury properties, spearheading world-class sustainable beachside resort hospitality.",
+    bio: "Extensive background with Indian Hotels Company Limited luxury properties, spearheading world-class sustainable beachside resort hospitality.",
   }
 ];
 
@@ -81,12 +81,11 @@ export function Leadership() {
               className="group bg-white rounded-xl border border-slate-200 shadow-md hover:shadow-xl hover:border-blue-400/80 transition-all duration-300 overflow-hidden flex flex-col justify-between"
             >
               <div>
-                <div className="relative h-[380px] w-full overflow-hidden bg-slate-100">
-                  <Image
-                    src={leader.image}
-                    alt={leader.name}
-                    fill
-                    className="object-cover object-top filter grayscale group-hover:grayscale-0 transition-all duration-700 transform group-hover:scale-105"
+                <div className="relative h-[300px] w-full overflow-hidden bg-gradient-to-b from-slate-100 to-blue-50 flex items-end justify-center">
+                  <div className="absolute inset-x-0 bottom-0 h-1 bg-blue-600/80" />
+                  <PersonIcon
+                    gender={leader.gender}
+                    className="w-56 h-56 text-slate-400 group-hover:text-blue-500 transition-colors duration-500"
                   />
                   <div className="absolute top-4 right-4 bg-slate-900/90 text-blue-400 font-serif text-xl font-bold px-3.5 py-1.5 rounded border border-slate-700">
                     {leader.number}

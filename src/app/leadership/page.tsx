@@ -11,7 +11,6 @@ const boardMembers = [
   {
     name: "Nava Jyoti Patnaik",
     role: "Managing Director",
-    image: "/images/navajyoti_patnaik.png",
     education: "Bachelor of Engineering in Industrial & Production, Manipal Institute of Technology (MIT), Karnataka",
     experience: "25+ Years Experience across Mining, Secondary Steel Manufacturing, Renewable Energy, Finance & Real Estate",
     description: [
@@ -23,7 +22,6 @@ const boardMembers = [
   {
     name: "Devjyoti Patnaik",
     role: "Director",
-    image: "/images/devjyoti_patnaik.png",
     education: "Bachelor of Commerce, BJB College, Utkal University, Odisha",
     experience: "25+ Years Experience in Automobile Retail, Media, Advertising, Natural Resources & Solar Power",
     description: [
@@ -35,11 +33,10 @@ const boardMembers = [
   {
     name: "Roopali Mohanti",
     role: "Director",
-    image: "/images/roopali_mohanti.png",
     education: "Institute of Hotel Management Catering Technology & Applied Nutrition, Kolkata (1993–96); Bachelor of Arts, Delhi University",
     experience: "10+ Years Experience in Ultra-Luxury Hospitality & Coastal Tourism Management",
     description: [
-      "Distinguished career with Indian Hotels Company Limited (IHCL, a Tata Enterprise), holding operational leadership positions across prestigious flagship properties including Taj Mahal Palace Mumbai, Taj Fort Aguada Goa, Taj Coromandel Chennai, and Taj Bengal Kolkata.",
+      "Distinguished career with Indian Hotels Company Limited (a Tata Enterprise), holding operational leadership positions across prestigious flagship properties including Taj Mahal Palace Mumbai, Taj Fort Aguada Goa, Taj Coromandel Chennai, and Taj Bengal Kolkata.",
       "Spearheaded the development and launch of the 90-key Taj Puri Resort & Spa, Puri, Odisha—which commenced commercial operations in December 2024 under Pravat Hospitality Private Limited.",
       "Champions eco-sensitive coastal hospitality, plastic-neutral resort governance, and the integration of traditional Odia heritage into luxury guest experiences."
     ]

@@ -83,7 +83,7 @@ const timelineEvents = [
     year: "2024",
     description: "Taj Puri Resort & Spa Commences Commercial Operations.",
     detail:
-      "The 90-key ultra-luxury beachside landmark on the Bay of Bengal opened in December 2024, developed under Pravat Hospitality and operated by Indian Hotels Company Limited (IHCL, a Tata Enterprise) under strict coastal eco-preservation guidelines.",
+      "The 90-key ultra-luxury beachside landmark on the Bay of Bengal opened in December 2024, developed under Pravat Hospitality and operated by Indian Hotels Company Limited (a Tata Enterprise) under strict coastal eco-preservation guidelines.",
     image: "/images/photos/resort-pool.jpg",
     yearNum: 2024,
     tag: "Sustainable Luxury",

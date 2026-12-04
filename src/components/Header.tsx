@@ -2,7 +2,6 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Menu, X, Leaf, ArrowRight } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -63,21 +62,7 @@ export function Header() {
             : "bg-gradient-to-b from-[#0A192F]/80 to-transparent py-5 lg:py-6"
         )}
       >
-        <div className="container mx-auto px-6 md:px-12 flex items-center justify-between gap-6">
-          <Link href="/" onClick={handleNavClick("/")} className="z-50 relative flex items-center shrink-0" aria-label="Jyoti Infrastructure – Home">
-            <Image
-              src="/logo.svg"
-              alt="Jyoti Infrastructure Logo"
-              width={64}
-              height={115}
-              className={cn(
-                "w-auto transition-all duration-300 drop-shadow-md",
-                isScrolled ? "h-10 md:h-12" : "h-12 md:h-14 lg:h-16"
-              )}
-              priority
-            />
-          </Link>
-
+        <div className="container mx-auto px-6 md:px-12 flex items-center justify-end gap-6 min-h-12">
           {/* Desktop navigation */}
           <nav aria-label="Main" className="hidden lg:flex items-center gap-1 xl:gap-2">
             {navLinks.map((link) => {

@@ -1,7 +1,6 @@
 import { Leaf } from "lucide-react";
 
 const commitments = [
-  "Net-Zero Pathway",
   "75 MW Renewable Energy",
   "Responsible Mining",
   "Land Reclamation & Reforestation",

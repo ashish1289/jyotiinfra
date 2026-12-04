@@ -34,7 +34,7 @@ export function FeaturedAsset() {
               className="space-y-4 text-slate-300 text-lg md:text-xl font-normal leading-relaxed"
             >
               <p>
-                Developed by the Group under Pravat Hospitality Private Limited and operated by Indian Hotels Company Limited (IHCL, a Tata Enterprise), Taj Puri Resort & Spa stands as an iconic beachside sanctuary on the Bay of Bengal.
+                Developed by the Group under Pravat Hospitality Private Limited and operated by Indian Hotels Company Limited (a Tata Enterprise), Taj Puri Resort & Spa stands as an iconic beachside sanctuary on the Bay of Bengal.
               </p>
               <p>
                 Commencing commercial operations in December 2024, the resort is engineered with eco-sensitive coastal conservation protocols, on-site sewage treatment recycling, and zero single-use plastics.
@@ -54,7 +54,7 @@ export function FeaturedAsset() {
               </div>
               <div className="p-4 rounded-lg bg-slate-900/80 border border-slate-800">
                 <p className="text-emerald-400 font-serif text-4xl font-bold mb-1">Taj</p>
-                <p className="uppercase tracking-widest text-xs font-semibold text-slate-400">IHCL (A Tata Enterprise)</p>
+                <p className="uppercase tracking-widest text-xs font-semibold text-slate-400">Indian Hotels Company Limited (A Tata Enterprise)</p>
               </div>
               <div className="col-span-2 p-4 rounded-lg bg-slate-900/80 border border-slate-800 flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-blue-400 shrink-0 mt-0.5" />

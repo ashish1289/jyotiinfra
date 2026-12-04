@@ -82,7 +82,7 @@ export const businessData: Record<string, BusinessDetail> = {
     subtitle: "Taj Puri Resort & Spa: Coastal Elegance on the Bay of Bengal",
     heroImage: "/images/photos/resort-pool.jpg",
     history: "Developed under Pravat Hospitality Private Limited, commencing commercial operations on 24 December 2024 with the iconic Taj brand.",
-    capabilities: "Ultra-luxury beachfront resort ownership, operated in partnership with Indian Hotels Company Limited (IHCL, a Tata Enterprise).",
+    capabilities: "Ultra-luxury beachfront resort ownership, operated in partnership with Indian Hotels Company Limited (a Tata Enterprise).",
     scale: "90-key luxury oceanfront resort featuring bespoke suites, wellness spa, signature coastal dining, and premier banquet lawns.",
     geographicalPresence: "Plot No: 545/1546, Sipasarubali, Puri, Odisha – 752001.",
     sustainabilityCommitment: "Eco-sensitive coastal construction, 100% wastewater recycling via advanced on-site STP, elimination of single-use plastics, and sourcing local Odia handcrafted textiles and produce.",

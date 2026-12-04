@@ -42,7 +42,7 @@ const SLIDES = [
 const STATS = [
   { label: "60+ Years", value: "Legacy Since 1960s" },
   { label: "7 Sectors", value: "Diversified Portfolio" },
-  { label: "4M+ Tonnes", value: "Responsible Ore / Year" },
+  { label: "4M+ Tonnes", value: "Responsible Mining / Year" },
   { label: "75 MW", value: "Solar & Wind Energy" },
   { label: "120k+ MT", value: "CO₂ Offset Annually" },
 ];
@@ -98,7 +98,7 @@ export function Hero() {
       </div>
 
       {/* ── Copy ── */}
-      <div className="container mx-auto px-6 md:px-12 relative z-10 flex-1 flex items-center pt-36 pb-16 md:pt-40">
+      <div className="container mx-auto px-6 md:px-12 relative z-10 flex-1 flex items-center pt-44 pb-16 md:pt-52 lg:pt-60">
         <div className="max-w-4xl text-white">
           <motion.div
             initial={{ opacity: 0, y: -16 }}
@@ -111,7 +111,7 @@ export function Hero() {
           </motion.div>
 
           <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl xl:text-[4.25rem] font-bold tracking-tight leading-[1.1] mb-7">
-            {["Building Businesses.", "Creating Assets."].map((line, i) => (
+            {["Establishing Businesses.", "Creating Assets."].map((line, i) => (
               <span key={line} className="block overflow-hidden pb-1">
                 <motion.span
                   className={`block ${i === 1 ? "text-slate-300" : "text-white"}`}
@@ -144,7 +144,7 @@ export function Hero() {
             A diversified Indian group creating enduring value through{" "}
             <span className="text-white font-normal">responsible mining</span>,{" "}
             <span className="text-white font-normal">renewable energy</span>, clean mobility,
-            inclusive finance and eco-conscious hospitality.
+            inclusive finance and luxury hospitality.
           </motion.p>
 
           <motion.div

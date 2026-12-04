@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Leaf, Shield, Zap, Car, Building2, Plane, Hotel } from "lucide-react";
+import { ArrowRight, Shield, Zap, Car, Building2, Plane, Hotel } from "lucide-react";
 import { useState } from "react";
 
 const businesses = [
@@ -14,7 +14,6 @@ const businesses = [
     image: "/images/photos/mining-open-pit.jpg",
     link: "/businesses/mining",
     icon: Shield,
-    esgNote: "Bio-fencing & dust suppression",
   },
   {
     title: "Renewable Energy",
@@ -23,7 +22,6 @@ const businesses = [
     image: "/images/photos/wind-sunset.jpg",
     link: "/businesses/renewable-energy",
     icon: Zap,
-    esgNote: "75 MW total clean capacity",
   },
   {
     title: "Automobile Retail & EV",
@@ -32,16 +30,14 @@ const businesses = [
     image: "/images/photos/ev-charging.jpg",
     link: "/businesses/automobile",
     icon: Car,
-    esgNote: "Active EV transition focus",
   },
   {
     title: "Luxury Hospitality",
     tag: "Eco-Conscious Tourism",
-    description: "Taj Puri Resort & Spa: 90-key ultra-luxury beachside landmark operated with IHCL, adhering to sustainable coastal conservation standards.",
+    description: "Taj Puri Resort & Spa: a 90-key luxury beachside landmark operated by Indian Hotels Company Limited, built to coastal conservation standards.",
     image: "/images/photos/resort-pool.jpg",
     link: "/businesses/hospitality",
     icon: Hotel,
-    esgNote: "Plastic-neutral operations",
   },
   {
     title: "Financial Services",
@@ -50,7 +46,6 @@ const businesses = [
     image: "/images/photos/financial-advisory.jpg",
     link: "/businesses/financial-services",
     icon: Shield,
-    esgNote: "Empowering semi-urban communities",
   },
   {
     title: "Commercial Real Estate",
@@ -59,7 +54,6 @@ const businesses = [
     image: "/images/photos/city-towers.jpg",
     link: "/businesses/real-estate",
     icon: Building2,
-    esgNote: "Long-term green asset creation",
   },
   {
     title: "Private Aviation",
@@ -68,7 +62,6 @@ const businesses = [
     image: "/images/photos/private-jet-sunset.jpg",
     link: "/businesses/aviation",
     icon: Plane,
-    esgNote: "Optimized route flight efficiency",
   },
 ];
 
@@ -111,13 +104,10 @@ function BusinessCard({
         <div className="absolute inset-0 bg-[#0A192F]/20 group-hover:bg-[#0A192F]/40 transition-colors duration-500 z-10" />
 
         {/* Top Tag & ESG Badge */}
-        <div className="absolute top-5 left-5 right-5 z-20 flex items-center justify-between gap-2">
-          <span className="px-3 py-1 rounded bg-slate-900/90 backdrop-blur-md border border-slate-700 text-blue-400 text-xs font-semibold uppercase tracking-wider">
+        <div className="absolute top-5 left-5 right-5 z-20 flex items-center">
+          <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md bg-[#0A192F]/85 backdrop-blur-md border border-blue-400/40 shadow-lg shadow-black/30 text-blue-200 text-xs font-semibold uppercase tracking-[0.14em] leading-none">
+            <span className="w-1.5 h-1.5 rounded-full bg-blue-400 shadow-[0_0_8px_rgba(96,165,250,0.9)]" aria-hidden />
             {business.tag}
-          </span>
-          <span className="px-2.5 py-1 rounded bg-emerald-950/80 backdrop-blur-md border border-emerald-800/80 text-emerald-300 text-xs font-medium flex items-center gap-1">
-            <Leaf className="w-3 h-3 text-emerald-400" />
-            <span className="hidden sm:inline">{business.esgNote}</span>
           </span>
         </div>
 

@@ -442,7 +442,7 @@ export default function SustainabilityPage() {
               <div className="p-8 space-y-3">
                 <h3 className="font-serif text-2xl font-bold text-white">Taj Puri Resort & Spa: Coastal Preservation</h3>
                 <p className="text-slate-300 text-base leading-relaxed font-normal">
-                  Operated with IHCL (a Tata Enterprise), Taj Puri enforces zero single-use plastic, comprehensive on-site greywater recycling for landscaped botanical gardens, and energy-conserving thermal architecture.
+                  Operated by Indian Hotels Company Limited (a Tata Enterprise), Taj Puri enforces zero single-use plastic, comprehensive on-site greywater recycling for landscaped botanical gardens, and energy-conserving thermal architecture.
                 </p>
               </div>
             </div>

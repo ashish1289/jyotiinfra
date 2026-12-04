@@ -63,7 +63,7 @@ const keyFactsMap: Record<string, KeyFact[]> = {
   ],
   hospitality: [
     { value: "90 Keys", label: "Beachside Luxury" },
-    { value: "Taj (IHCL)", label: "Operator Brand" },
+    { value: "Taj", label: "Operated by Indian Hotels Company Limited" },
     { value: "Puri Coast", label: "Bay of Bengal" },
     { value: "Plastic-Free", label: "Eco-Conscious" },
   ],
